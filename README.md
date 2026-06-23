@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Vortex
 
-## Getting Started
+Vortex es una aplicacion SaaS de finanzas personales creada para ayudar a los usuarios a organizar, entender y mejorar su vida financiera desde un solo lugar.
 
-First, run the development server:
+## Descripcion
+
+La plataforma permite gestionar ingresos, gastos, presupuestos y metas financieras con una experiencia moderna, simple y enfocada en la toma de decisiones. La idea principal de Vortex es convertir la informacion financiera diaria en datos claros, utiles y faciles de seguir.
+
+## Objetivo del producto
+
+Vortex busca ayudar a personas y pequenos equipos a:
+
+- registrar sus movimientos financieros
+- visualizar ingresos y gastos
+- controlar presupuestos mensuales
+- dar seguimiento a metas de ahorro
+- mejorar la planificacion financiera personal
+
+## Funcionalidades principales
+
+- panel principal con resumen financiero
+- seguimiento de ingresos y egresos
+- categorias de gastos
+- control de presupuesto
+- reportes y visualizaciones
+- gestion de metas de ahorro
+- experiencia SaaS accesible desde la web
+
+## Propuesta de valor
+
+Vortex ofrece una solucion SaaS para finanzas personales que centraliza la informacion economica del usuario en una sola aplicacion. Esto facilita el control del dinero, mejora la visibilidad de los habitos financieros y apoya una mejor toma de decisiones.
+
+## Tecnologias
+
+Este proyecto esta construido con:
+
+- Next.js
+- React
+- TypeScript
+
+## Ejecucion local
+
+Para correr el proyecto en desarrollo:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Luego abre [http://localhost:3000](http://localhost:3000) en tu navegador.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Vision
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+La vision de Vortex es convertirse en una plataforma moderna de finanzas personales donde cada usuario pueda monitorear su dinero, entender su comportamiento financiero y construir una mejor estabilidad economica a largo plazo.
