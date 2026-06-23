@@ -50,4 +50,4 @@ Luego abre [http://localhost:3000](http://localhost:3000) en tu navegador.
 
 ## Vision
 
-La vision de Vortex es convertirse en una plataforma moderna de finanzas personales donde cada usuario pueda monitorear su dinero, entender su comportamiento financiero y construir una mejor estabilidad economica a largo plazo.
+La vision de Vortex 1.0v es convertirse en una plataforma moderna de finanzas personales donde cada usuario pueda monitorear su dinero, entender su comportamiento financiero y construir una mejor estabilidad economica a largo plazo.
