@@ -26,6 +26,19 @@ Vortex busca ayudar a personas y pequenos equipos a:
 - gestion de metas de ahorro
 - experiencia SaaS accesible desde la web
 
+## Vortex Finance soluciona
+
+- control de gastos
+- ingresos
+- egresos
+- presupuestos
+- tarjetas de credito
+- metodo de ahorro
+- educacion financiera
+- analisis de habitos
+- comunidad activa
+- precios y variables economicas
+
 ## Propuesta de valor
 
 Vortex ofrece una solucion SaaS para finanzas personales que centraliza la informacion economica del usuario en una sola aplicacion. Esto facilita el control del dinero, mejora la visibilidad de los habitos financieros y apoya una mejor toma de decisiones.
